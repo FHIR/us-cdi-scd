@@ -32,7 +32,7 @@ Figure 2 shows the information exchanged in the two use cases addressed by this 
 | Medication | [USCDI-SCD MedicationRequest](StructureDefinition-uscdi-scd-medicationrequest.html) and [USCDI-SCD Medication](StructureDefinition-uscdi-scd-medication.html) |
 | Biologically Derived Product | [USCDI-SCD BiologicallyDerivedProduct](StructureDefinition-uscdi-scd-biologicallyderivedproduct.html) |
 
-The [USCDI+ SCD Data Elements](uscdi-plus.html) page maps each data element in ONC's Version 1 USCDI+ SCD data element lists to the profile and element that represents it, and lists the data elements not yet covered.
+The [USCDI+ SCD Data Elements](uscdi-plus.html) page maps each data element in ONC's USCDI+ SCD data element lists to the profile and element that represents it, and lists the data elements not yet covered.
 
 ---
 
