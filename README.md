@@ -78,7 +78,7 @@ This draft IG (version 0.1.0) is intended for Connectathon testing and piloting.
 │   ├── generate-mapping.js         # Writes data-element-mapping.md and its CSV (run after a build)
 │   ├── generate-uscdi-plus.js      # Writes uscdi-plus.md from ONC's data element lists
 │   ├── generate-value-set-workbook.py # Writes the value set spreadsheet from fsh-generated (run after SUSHI)
-│   └── data/                       # ONC USCDI+ SCD data element lists (Version 1)
+│   └── data/                       # ONC USCDI+ SCD data element lists (final, December 2026)
 │
 ├── terminology-review/            # Terminology review of the SCD value set workbook (not published)
 │
@@ -171,7 +171,7 @@ This guide is developed under the FHIR Community Process, tested at a connectath
 - [ ] Select codes for stem cell products from bone marrow and cord blood (ISBT 128)
 - [ ] Resolve the project-team and terminology decisions listed on the Known Issues and Open Questions page
 - [ ] Resolve the open items on the Exchange Workflow page and complete the CapabilityStatements (search parameters, SMART scopes)
-- [x] Map ONC's Version 1 USCDI+ SCD data elements to the profiles (USCDI+ SCD Data Elements page)
+- [x] Map ONC's final USCDI+ SCD data elements to the profiles (USCDI+ SCD Data Elements page)
 - [ ] Resolve the USCDI+ SCD coverage gaps listed on the Known Issues and Open Questions page
 - [ ] Add test data for additional patients, including a pediatric patient
 - [ ] Decide whether to retire the SCD Hydroxyurea Adherence extension in favor of the US Core Medication Adherence extension (OQ-28)

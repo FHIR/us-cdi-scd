@@ -30,7 +30,7 @@ This section summarizes what implementing this guide involves for a hospital or 
 
 - **The problem.** Care for people living with SCD is often fragmented across settings, and important information may not be available when a patient sees a new provider or arrives at an emergency department. See [Background](background.html).
 - **What the guide supports.** Two use cases defined by ONC's USCDI+ SCD project: recording and sharing an SCD diagnosis with its subtype (SCD Diagnosis), and giving emergency care teams the patient's SCD history (SCD Emergency Care). See [Scope and Usage](scope_and_usage.html#use-case-scenarios) for a scenario of each.
-- **Starting point.** The guide builds on US Core 8.0.1. Both of its CapabilityStatements import the US Core CapabilityStatements. Of the 75 USCDI+ SCD data elements, 55 are represented in this guide's profiles, 15 in US Core profiles used directly, 3 partly and 2 not yet. The additions on top of US Core are listed under [What This Guide Adds to US Core](conformance.html#what-this-guide-adds-to-us-core).
+- **Starting point.** The guide builds on US Core 8.0.1. Both of its CapabilityStatements import the US Core CapabilityStatements. Of the 72 USCDI+ SCD data elements, 55 are represented in this guide's profiles, 15 in US Core profiles used directly, 1 partly and 1 not yet. The additions on top of US Core are listed under [What This Guide Adds to US Core](conformance.html#what-this-guide-adds-to-us-core).
 - **Status.** This is a draft (version 0.1.0), developed under the FHIR Community Process. It has been tested at a connectathon and is reviewed by subject matter experts and the HL7 Public Health Work Group. Parts of the exchange workflow, including how records are located and how systems in different organizations authorize each other, are still open questions. See [Known Issues and Open Questions](issues.html).
 - **Requirements.** Conformance to this guide is voluntary unless a program or agreement that an organization participates in requires it.
 
@@ -132,7 +132,7 @@ No. It is a draft (version 0.1.0). Its known limitations and open questions are 
 US Core 8.0.1, which implements USCDI v5. Newer versions of US Core have since been published ([KI-14](issues.html#ki-14)).
 
 **Does it cover all of ONC's USCDI+ SCD data elements?**
-Of the 75 USCDI+ SCD data elements, 55 are represented in this guide's profiles, 15 in US Core profiles used directly, 3 partly and 2 not yet. See [USCDI+ SCD Data Elements](uscdi-plus.html).
+Of the 72 USCDI+ SCD data elements, 55 are represented in this guide's profiles, 15 in US Core profiles used directly, 1 partly and 1 not yet. See [USCDI+ SCD Data Elements](uscdi-plus.html).
 
 ---
 
